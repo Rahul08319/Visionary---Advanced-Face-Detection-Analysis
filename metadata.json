@@ -1,0 +1,7 @@
+{
+  "name": "Visionary - Advanced Face Detection & Analysis",
+  "description": "A high-tech face detection system leveraging Gemini AI for real-time facial recognition, emotion analysis, and attribute detection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
